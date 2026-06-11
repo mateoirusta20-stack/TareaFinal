@@ -1,0 +1,74 @@
+body{
+    background: yellow;
+    margin: 0;
+    padding: 0;
+}
+
+.principal{
+    width: 90%;
+    margin: auto;
+    background: yellow;
+    border: 5px solid blueviolet;
+}
+
+.titulo{
+    text-align: center;
+    color: green;
+    font-weight: bold;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-around;
+
+    border-top: 5px solid blueviolet;
+    border-bottom: 5px solid blueviolet;
+
+    padding: 20px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: green;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.contenido{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+
+    padding: 10px;
+}
+
+.caja{
+    border: 5px solid blueviolet;
+    min-height: 400px;
+    padding: 10px;
+}
+
+.footer{
+    border-top: 5px solid blueviolet;
+
+    text-align: center;
+
+    color: green;
+
+    font-size: 40px;
+
+    font-weight: bold;
+
+    padding: 20px;
+}
+
+.carousel img{
+    height:300px;
+    object-fit:cover;
+}
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
